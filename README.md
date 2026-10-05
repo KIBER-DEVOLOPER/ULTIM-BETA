@@ -1,15 +1,17 @@
 # ULTIM-BETA
-Ultimate console OS environment built with Python (Ультимативная среда консольной ОС, созданная на Python)
 
-# 🚀 ULTIM BETA OS (v2.0 Coming Soon)
+Ультимативная среда консольной ОС, созданная на Python
 
-Ultimate interactive console OS environment built entirely with Python.
+## 🚀 Операционная система ULTIM BETA (Версия 2.0 Скоро)
 
-## ⚙️ Core Features
-* **NEXUS CORE** — Fast dynamic module loader
-* **ULTIM DYNAMIC IMPORTER** — Isolated RAM memory compilation
-* **GAMEPING** — Advanced TCP game server network audit tool
-* **CALEND & DAYRZ** — Cyber-calendar with date range calculator
+Ультимативная интерактивная консольная среда ОС, полностью созданная на Python.
+
+## ⚙️ Ключевые особенности
+* **NEXUS CORE** — Быстрый динамический загрузчик модулей
+* **ULTIM DYNAMIC IMPORTER** — Изолированная компиляция файлов прямо в оперативную память (ОЗУ)
+* **GAMEPING** — Продвинутый сетевой инструмент аудита игровых TCP-серверов
+* **CALEND & DAYRZ** — Кибер-календарь с калькулятором временных диапазонов и дат
+
 
 ## Как установить библиотеки:
 * **1**. Скачать ядро ***ULTIM BETA***
