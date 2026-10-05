@@ -1,4 +1,4 @@
-<img width="2560" height="1080" alt="изображение" src="https://github.com/user-attachments/assets/74ac930d-7b16-4de7-ab3c-8d96f4652800" /># ULTIM-BETA
+# ULTIM-BETA
 
 Ультимативная среда консольной ОС, созданная на Python 
 ### Часть команд не оптимизирована и не ориентирована на Linux, BETA разрабатывается в основе под ***Windows*** 
