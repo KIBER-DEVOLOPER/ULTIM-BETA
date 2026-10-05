@@ -10,3 +10,7 @@ Ultimate interactive console OS environment built entirely with Python.
 * **ULTIM DYNAMIC IMPORTER** — Isolated RAM memory compilation
 * **GAMEPING** — Advanced TCP game server network audit tool
 * **CALEND & DAYRZ** — Cyber-calendar with date range calculator
+
+## Как установить библиотеки:
+* **1**. Скачать ядро ***ULTIM BETA***
+* **2**.
