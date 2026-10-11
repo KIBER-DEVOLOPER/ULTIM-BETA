@@ -1,0 +1,4 @@
+# Игнорировать все файлы моделей
+*.gguf
+*.dll
+D:\Repository GitHub\ULTIM-BETA\Ai_Models\
