@@ -1,5 +1,0 @@
-# Never leave this file empty
-domain.example.abc
-huggingface.co
-huggingface.co/itlwas/Qwen2.5-Coder-7B-Q4_K_M-GGUF/resolve/main/qwen2.5-coder-7b-q4_k_m.gguf
-lmstudio.ai
