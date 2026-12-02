@@ -1,4 +1,16 @@
 # Игнорировать все файлы моделей
 *.gguf
 *.dll
-D:\Repository GitHub\ULTIM-BETA\Ai_Models\
+*.bat
+
+.gitignore
+
+# Игнорировать папки
+Ai_Models/
+.idea/
+Configs/ai_key.json
+Configs/virustot_config.json
+Configs/steam_config.json
+Configs/clicker_save.json
+Configs/aliases.json
+
